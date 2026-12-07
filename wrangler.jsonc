@@ -1,0 +1,12 @@
+{
+  "name": "oasys-docs",
+  "compatibility_date": "2026-12-07",
+  // Static assets only (no Worker script). Output of `docusaurus build`.
+  "assets": {
+    "directory": "./build",
+    // Equivalent of Vercel `cleanUrls: true`: /foo serves foo.html, /foo.html redirects to /foo.
+    "html_handling": "auto-trailing-slash",
+    // Serve build/404.html with status 404 for unknown paths (same as Vercel).
+    "not_found_handling": "404-page"
+  }
+}
