@@ -1,6 +1,7 @@
 {
   "name": "oasys-docs",
   "compatibility_date": "2026-12-07",
+  "routes": [{ "pattern": "docs.oasys.games", "custom_domain": true }],
   // Static assets only (no Worker script). Output of `docusaurus build`.
   "assets": {
     "directory": "./build",
